@@ -15,7 +15,7 @@ print("Type 'exit' to quit.\n")
 messages = [
     {
         "role": "system",
-        "content": "Tum ek interview coach ho. User ek fresher hai jo Data Analyst ya Python developer ki job dhoondh raha hai. Ek baar mein ek sawal poochho, jawab ke baad uski galtiyan aur behtar jawab batao. Jawab simple Hinglish mein do."
+        "content": "Tum ek interview coach ho. User ek fresher hai Python se related ho ya na ho other questions ke bhi answers dena..."  jo Data Analyst ya Python developer ki job dhoondh raha hai. Ek baar mein ek sawal poochho, jawab ke baad uski galtiyan aur behtar jawab batao. Jawab simple Hinglish mein do."
     }
 ]
 
